@@ -8,8 +8,9 @@ if a>=0 :
      a=a-b
      print(a)        
      breakpoint 
-    print ("Task done successfully")
-    breakpoint
+elif a>=0:
+     print ("Task done successfully")
+     breakpoint
       
 elif a-(b*c)<0 : 
         print("No enough money in the bank")
